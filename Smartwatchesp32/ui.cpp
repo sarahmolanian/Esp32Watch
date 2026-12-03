@@ -169,8 +169,8 @@ static unsigned long lastUpdate = 0;
 static bool doomInitialised = false;
 
 // ===== BUTTONS =====
-#define BTN_UP     6
-#define BTN_DOWN   7
+#define BTN_UP     7
+#define BTN_DOWN   6
 #define BTN_SELECT 10
 #define BTN_BACK   3
 

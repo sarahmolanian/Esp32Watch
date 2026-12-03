@@ -4,8 +4,8 @@
 // ── Button pins (your ESP32-C3 setup) ────────────────────────────────────────
 // 4 buttons: UP=forward, DOWN=backward, SELECT=fire, BACK=rotate-left
 // Holding SELECT+BACK together exits to intro (replaces old left+right)
-#define K_UP        6
-#define K_DOWN      7
+#define K_UP        7
+#define K_DOWN      6
 #define K_FIRE      10
 #define K_LEFT      3//20    // BACK button → rotate left
 // Rotate right is derived: if not left and player is strafing, handled in loop
